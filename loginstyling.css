@@ -1,0 +1,165 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial;
+}
+
+body {
+  background-color: #82c4c3;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.logincard {
+  background-color: white;
+  width: 380px;
+  border-radius: 6px;
+  
+  text-align: center;
+  padding-bottom: 30px;
+}
+
+.cardtop {
+  padding: 30px;
+  background-color: white;
+}
+
+.title {
+  font-size: 24px;
+  color: black;
+  margin-bottom: 15px;
+}
+
+.loginform {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.input{
+  width: 100%;
+  padding: 10px 14px;
+  margin-bottom: 12px;
+  border: 1.5px solid #28b5b5;
+  border-radius: 4px;
+  font-size: 14px;
+  outline: none;
+  color: #666;
+}
+
+.options{
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  margin-bottom: 20px;
+}
+
+.remember{
+  color: #999;
+}
+
+.forgotpassword {
+  color: #e63946;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.loginbutton {
+  background-color: #28b5b5;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 8px 24px;
+  font-weight: bold;
+  cursor: pointer;
+  text-transform: uppercase;
+}
+
+
+
+.socialmedia {
+  background-color: #fcfcfc;
+  border-top: 1px solid #eee;
+  padding: 25px 30px 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.text {
+  font-size: 12px;
+  color: #444444;
+  margin-bottom: 15px;
+}
+
+.socialbuttons {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.X,
+.facebook,
+.google {
+  flex: 1;
+  padding: 8px 0;
+  color: white;
+  border: none;
+  border-radius: 3px;
+  font-weight: bold;
+  font-size: 12px;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+  text-align: center;
+}
+
+.X {
+  background-color: black;
+}
+
+.facebook {
+  background-color: #3b5998;
+}
+
+.google {
+  background-color: #dd4b39;
+}
+
+.registertext {
+  font-size: 13px;
+  color: #333333;
+  margin-top: 15px;
+  margin-bottom: 15px;
+  padding-top: 15px;
+  border-top: 1px solid #e0e0e0;
+  width: 84%;
+  display: inline-block;
+}
+
+.registerlink {
+  color: #e63946;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.registerbutton{
+  border: none;
+  border-radius: 4px;
+  padding: 8px 24px;
+  font-weight: bold;
+  cursor: pointer;
+  text-transform: uppercase;
+  background-color: #28b5b5;
+  color: white;
+}
+
+
+

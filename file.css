@@ -1,0 +1,179 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding:0;
+  font-family: Arial;
+}
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background-color:#4A0007 ;
+    text-transform: capitalize;
+    border-radius:0;
+    padding:20px;
+    position:sticky;
+}
+.navbar img{
+   width:90px;
+}
+.container{
+     max-width:1400px;
+     margin:0 auto;
+     padding:0 20px;
+}
+.navlink{
+    display:flex;
+    justify-content:space-between;
+    font-weight: bold;
+    list-style:none;
+    gap:20px;
+}
+a{
+    text-decoration:none;
+    color:white;
+
+}
+
+.hero{
+    background-image: url("https://preview.redd.it/by-request-i-made-a-4k-amd-wallpaper-3840x2160-v0-x7to1olb6qmz.jpg?auto=webp&s=8c684b4b459e1d344d5898b277bbc88237f6c35c");
+    background-repeat:no-repeat;
+    background-size:cover;
+    min-height:100vh;
+    width:100%;
+    background-position:center;
+    
+    
+}
+.about{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+.herocontent{
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    border-radius:6px;
+    padding:20px;
+    background-color:#4A0007;
+    margin:20px;
+    width:650px;
+    line-height:1.5;
+}
+.herocontent h1{
+    margin-bottom:24px;
+    text-align:center;
+    font-weight:bold;
+    font-size:30px;
+}
+.herocontent p{
+    text-align: center;
+    font-size:18px;
+}
+.series{
+    display:flex;
+    align-items:center;
+    justify-content: center;
+    line-height:2;
+    flex-direction: column;
+    margin:20px 0;
+}
+.series h2{
+    font-size:28px;
+}
+.series h4{
+    font-size:22px;
+}
+.series-cards{
+    display:flex;
+    justify-content:left;
+    align-items:start;
+    flex-direction:column;
+
+}
+.card2{
+    position:relative;
+    margin:40px 0;
+    border-radius:18px;
+}
+.card2 h3{
+    padding:10px;
+    text-align:left;
+    font-weight:bold;
+    padding-left:22px;;
+    font-size:27px;
+} 
+.card-content{
+    display:flex;
+    justify-content:flex-start;
+    
+    margin:10px 0;
+    gap:20px;
+    
+}
+.card-content img{
+    width:500px;
+    height:360px;
+    object-fit:cover;
+    object-position:center;
+}
+.text-content{
+    color:black;
+    display:flex;
+    flex-direction:column;
+    justify-content:flex-start;
+    align-items: flex-start;
+    text-align:justify;
+    padding:21px;
+    flex:1;
+    margin-bottom:4px;
+    line-height:1.5;
+    
+    
+}
+.text-content h4{
+    padding-top:15px;
+
+}
+.text-content ul{
+    list-style:none;
+    padding:20px;
+    line-height:1.5;
+}
+.main{
+     display: flex; 
+     justify-content:center; 
+      align-items:center;
+      gap:10px; 
+      margin:18px; 
+}
+.card1{ 
+    position: relative;
+    border-radius:10px;
+    border:black solid 5px;
+    height:500px;
+    width:300px;
+    
+} 
+.card1main{
+    border:#4A0007 solid 2px;
+   
+}
+.img{ 
+        height:100%; 
+        width:100%;
+        object-fit:cover; 
+} 
+.content{ 
+     display:flex; 
+     flex-direction:column; 
+     text-align:center; 
+     color:black; 
+     z-index:1;
+     line-height:1.5; 
+     font-weight:4px; 
+     
+}
